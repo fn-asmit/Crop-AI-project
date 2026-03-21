@@ -1,0 +1,49 @@
+Crop rotation rules:
+Wheat -> Rice -> good rotation
+Tomato -> Potato -> disease risk
+Rice -> Rice -> soil nutrient loss
+
+Crop family rules:
+Tomato, Potato, Chilli -> same family
+Same family repeatedly -> disease risk
+
+Fertilizer rules:
+Heavy feeder crops -> rice, wheat, cotton
+Too much nitrogen -> fungus risk
+Low nitrogen -> yellow leaves
+
+Soil rules:
+Rice -> wet soil
+Potato -> loose soil
+Tomato -> well drained soil
+
+Irrigation rules:
+Rice -> high water
+Onion -> moderate water
+Groundnut -> low water
+Too much water -> root rot
+
+Weather risk rules:
+Humidity high -> fungus risk
+Heavy rain -> root rot
+High temp -> stress
+Wind high -> plant damage
+
+Crop-specific weather rules:
+Rice + humidity -> blast risk
+Tomato + humidity -> blight
+Potato + rain -> late blight
+Grapes + humidity -> mildew
+
+Activity rules:
+No fertilizer -> deficiency risk
+Too much fertilizer -> burn risk
+No irrigation -> stress
+Late spray -> disease spread
+
+Combined rules:
+Last crop wheat + current rice + humidity high -> fungus risk
+Last crop tomato + current potato -> disease risk
+Rain + fertilizer -> nutrient loss
+Scan spots + humidity -> fungal disease
+Same crop repeated -> soil weak

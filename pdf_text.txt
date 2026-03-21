@@ -1,0 +1,694 @@
+Beginner Organic Home Garden Guide
+Grow Crops Naturally at Home
+Tomato | Potato | Chilli | Wheat | Groundnut
+-------------------------------------------------------------------------------------
+This guide gives complete day-by-day growing plans for 5 crops using only organic methods. Every
+step includes what to do, when to do it, which organic fertilizer or compost to use, which organic
+pesticide to apply, and tips to get the best results. Designed for beginners growing in a home garden
+or small plot.
+-------------------------------------------------------------------------------------
+Table of Contents
+Section 1 - Organic Inputs Reference (Fertilizers, Composts, Pesticides)
+Section 2 - Tomato — Complete Growing Plan (90 days)
+Section 3 - Potato — Complete Growing Plan (90 days)
+Section 4 - Chilli — Complete Growing Plan (120 days)
+Section 5 - Wheat — Complete Growing Plan (120 days)
+Section 6 - Groundnut — Complete Growing Plan (110 days)
+Section 7 - Common Problems and Organic Solutions
+Section 8 - AI Planner Tips and Activity Rules
+
+SECTION 1 — ORGANIC INPUTS REFERENCE
+-------------------------------------------------------------------------------------
+These are the only inputs used in this guide. All are organic, safe for home garden use, and
+available at local nurseries or online. No chemical fertilizer or synthetic pesticide is used anywhere
+in this guide.
+Organic Fertilizers and Soil Amendments
+Compost (Home or Vermicompost)
+Made from kitchen vegetable scraps, dry leaves, and cow dung. Provides all major and minor
+nutrients slowly. How to use: mix 2 to 3 handfuls per planting hole or spread 1 inch layer on soil
+surface. Apply at planting and again at 30 days and 60 days. Tip: Vermicompost from
+earthworms is the best quality — dark brown and crumbly.
+Cow Dung Manure (FYM — Farm Yard Manure)
+Fully dried and composted cow dung. Improves soil texture and adds Nitrogen, Phosphorus,
+Potassium. How to use: mix 1 kg per square foot into soil before planting. Must be fully
+composted and dry — fresh cow dung burns plant roots. Apply as basal dose before sowing or
+transplanting.
+Neem Cake (Neem Khali)
+Leftover pressed neem seed after oil extraction. Acts as both fertilizer and pest repellent.
+Provides Nitrogen slowly. Repels soil insects, nematodes, and white grubs. How to use: mix 100
+grams per square foot into soil before planting. Also apply as top dressing around plants at 30
+days.
+Jeevamrit (Fermented Bio-Fertilizer)
+Traditional Indian liquid fertilizer made at home. Mix: 10 litres water + 1 kg fresh cow dung + 1
+cup cow urine + 1 handful chickpea flour + 1 handful jaggery + handful of soil from under a tree.
+Stir and ferment in shade for 48 hours. Strain and dilute 1 part to 10 parts water. Apply as soil
+drench every 15 days. Provides live beneficial bacteria to soil.
+Panchagavya
+Organic liquid made from 5 cow-derived products. Mix: cow dung, cow urine, milk, curd, ghee —
+fermented for 7 days. Dilute 3% (30 mL per litre of water). Foliar spray every 15 days — boosts
+plant immunity, flowering, and fruit set. Available ready-made at organic farming shops.
+Bone Meal
+Powdered animal bones. Slow-release Phosphorus and Calcium. How to use: mix 1 tablespoon
+per planting hole. Best applied at sowing time. Excellent for root crops like Potato and Groundnut.
+Promotes root development and flowering.
+Wood Ash
+Ash from burning dry wood. Provides Potassium and Calcium. Raises soil pH slightly. How to
+use: sprinkle 1 handful around each plant once a month. Also deters ants, slugs, and some
+insects. Do not use in acidic soils.
+Banana Peel Fertilizer
+Dry banana peels in sun, then powder them. High in Potassium. How to use: bury chopped
+banana peels around plants OR soak peels in water for 48 hours and use the water to water
+plants. Excellent for fruiting crops — Tomato, Chilli. Apply every 15 days during flowering and
+fruiting stage.
+
+Epsom Salt (Magnesium Sulphate)
+Mineral salt — allowed in organic farming. Provides Magnesium and Sulphur. How to use:
+dissolve 1 teaspoon in 1 litre of water. Spray on leaves or water soil. Apply when leaves show
+yellowing between veins (Magnesium deficiency). Use once every 2 weeks maximum.
+Seaweed Extract
+Liquid extract from seaweed. Contains natural growth hormones, trace minerals, and Potassium.
+How to use: dilute 2 mL per litre of water. Foliar spray every 15 days. Improves flowering, fruit
+set, and stress tolerance. Available at garden shops as liquid.
+Organic Pest and Disease Control
+Neem Oil Spray
+Mix 5 mL neem oil + 1 mL liquid soap (emulsifier) in 1 litre of warm water. Shake well. Spray on
+all plant surfaces including leaf undersides. Controls: Aphids, Whitefly, Mites, Powdery Mildew,
+Leaf Curl. Apply every 7 to 10 days as preventive spray. Apply in evening — sunlight degrades
+neem oil.
+Garlic-Chilli Spray
+Blend 10 garlic cloves + 10 green chillies in 1 cup water. Strain. Dilute in 1 litre water. Spray on
+plants. Repels Aphids, Caterpillars, and sucking insects. Apply every 5 to 7 days. Safe and easy
+to make at home.
+Baking Soda Spray (Sodium Bicarbonate)
+Mix 1 teaspoon baking soda + 1 teaspoon cooking oil + 1 litre water. Controls: Powdery Mildew,
+Early Blight, Fungal leaf spots. Apply at first sign of white powder or spots on leaves. Repeat
+every 5 days.
+Turmeric Paste
+Mix 1 teaspoon turmeric powder in 1 litre water. Spray on plants. Antifungal and antibacterial.
+Helps prevent fungal diseases and wound infections on stems. Apply after pruning or any plant
+injury.
+Buttermilk Spray
+Dilute buttermilk 1 part in 9 parts water. Spray on leaves. Controls Powdery Mildew. The lactic
+acid bacteria in buttermilk suppress fungal growth. Apply every 7 days during humid weather.
+Trichoderma Powder (Biological Fungicide)
+Available at organic farming shops. Contains beneficial fungus that kills soil pathogens. Mix 10
+grams in 1 litre water. Apply as soil drench around plant base. Prevents Root Rot, Damping Off,
+and Wilt. Apply at transplanting and once every 30 days.
+Sticky Yellow Traps
+Yellow-coloured sticky cards hung at plant canopy level. Physically trap Whitefly, Aphids, Fungus
+Gnats, and Leafminers. Hang 1 trap per 4 to 5 plants. Replace when fully covered. Monitoring
+tool — high catches warn you to spray before outbreak.
+Copper Sulphate + Lime (Bordeaux Mixture) — Organic
+Mix 50 grams copper sulphate + 50 grams lime in 5 litres water. Spray on plants for fungal and
+bacterial disease prevention. Controls: Downy Mildew, Anthracnose, Bacterial Canker, Late
+Blight. Apply every 15 days as preventive spray. Apply in morning. Wash hands after use.
+
+SECTION 2 — TOMATO (Beginner-Friendly)
+-------------------------------------------------------------------------------------
+Crop Type: Beginner-Friendly
+Total Days to Harvest: 70 to 90 days from transplanting
+Season: Rabi (October to February) or Spring (February to May)
+Space Needed: 1 plant per 2 square feet. Minimum pot size 12 inch diameter.
+Sunlight: Full sun — minimum 6 hours direct sunlight daily
+Soil: Well-drained loamy soil with pH 6.0 to 6.8. Mix garden soil + compost + sand in 2:1:1 ratio.
+Watering: Regular — every 2 days. Never let soil dry completely. Avoid wetting leaves.
+Difficulty: Easy. Very suitable for home garden and container growing.
+Complete Day-by-Day Growing Plan
+Day 1 — Prepare Soil and Container
+Fill pot or garden bed with soil mix: 2 parts garden soil + 1 part compost + 1 part coarse sand.
+Add 2 handfuls of Neem Cake and 1 tablespoon Bone Meal per pot. Mix well. Water the soil and
+let it rest for 2 days before planting. Ensure pot has drainage holes — tomato roots must never sit
+in water.
+Day 3 — Prepare Nursery / Buy Seedlings
+Option 1 (easiest): Buy 25 to 30 day old tomato seedlings from a nursery. Look for short, stocky,
+dark green seedlings — avoid tall thin pale ones. Option 2 (from seed): Fill small cups with
+compost. Sow 2 seeds per cup, 1 cm deep. Water lightly. Cover with newspaper to retain
+moisture. Seeds germinate in 5 to 7 days. Remove covering once sprouts appear. Thin to 1
+seedling per cup.
+Day 7 — Transplanting Seedlings
+Transplant when seedlings are 10 to 15 cm tall with 4 to 5 true leaves. Dig a hole slightly deeper
+than the root ball. Add 1 handful of vermicompost to the hole. Place seedling, fill soil around it,
+and firm gently. Water immediately after transplanting. Provide shade for first 2 days if weather is
+hot — helps seedling recover from transplant shock. Space plants 45 cm apart if growing in
+ground.
+Day 10 — First Watering Routine
+Water every 2 days in cool weather, every day in hot weather. Water at base of plant — avoid
+wetting leaves as wet leaves invite fungal disease. Best time to water: early morning. Never water
+in evening — keeps soil damp overnight.
+Day 14 — First Neem Oil Spray (Preventive)
+Mix 5 mL neem oil + 1 mL liquid soap in 1 litre warm water. Spray on all leaves including
+undersides. This is preventive — apply before pests appear. Repeat every 10 days throughout
+the crop. Apply in evening after 5 PM.
+Day 15 — First Jeevamrit Application
+Dilute Jeevamrit 1 part in 10 parts water. Apply 500 mL around base of each plant. This feeds
+beneficial soil bacteria and provides micronutrients. Repeat every 15 days throughout the crop
+cycle.
+Day 21 — Install Support Stakes
+Push a 1 metre bamboo stake or wooden stick 20 cm into soil next to each plant. Loosely tie the
+main stem to the stake using soft cloth or garden twine. Tomato plants grow tall and need support
+
+— without it they fall and fruits rot on ground.
+Day 25 — First Compost Top Dressing
+Spread 1 handful of vermicompost around the base of each plant in a ring. Do not pile compost
+against the stem — leave 5 cm gap from stem to prevent rot. Water after applying to help
+nutrients soak into soil.
+Day 28 — Pruning Suckers
+Remove suckers — small shoots growing from the joint between main stem and leaf branch.
+Pinch them off when small (2 to 3 cm). Removing suckers directs plant energy to fruits. Keep 1 to
+2 main stems per plant. Use clean scissors or fingers.
+Day 30 — Check for Pests — First Inspection
+Inspect every leaf carefully including underside. Look for: Aphids (tiny green or black clusters),
+Whitefly (small white flies that flutter when disturbed), Leaf curl (virus symptom), Yellow spots or
+brown rings. If aphids or whitefly found: spray Garlic-Chilli Spray immediately. If no pests:
+continue preventive Neem Oil spray every 10 days.
+Day 35 — Banana Peel Potassium Boost
+Bury 3 to 4 chopped banana peels around each plant just under the soil surface. Or soak banana
+peels in water for 48 hours and water plants with this liquid. Potassium promotes flower and fruit
+development. Apply every 15 days from this point.
+Day 40 — Flowering Stage — Panchagavya Spray
+When flowers start to appear, spray Panchagavya at 3 percent dilution (30 mL per litre). This
+promotes more flower formation and improves fruit set. Apply in morning or evening. Repeat
+every 15 days during flowering and fruiting.
+Day 42 — Magnesium Spray for Healthy Leaves
+Dissolve 1 teaspoon Epsom Salt in 1 litre water. Spray on all leaves. Magnesium helps
+chlorophyll production and keeps leaves dark green. If leaves show yellowing between veins —
+apply immediately. Preventive dose every 2 weeks from this stage.
+Day 45 — Fruit Set Stage — Increase Watering
+Once small green fruits appear, increase watering to daily. Irregular watering at this stage causes
+Blossom End Rot — dark bottom on fruits. Consistent soil moisture is the single most important
+thing at this stage. Add mulch (dry leaves or straw) around plants to retain soil moisture.
+Day 50 — Second Compost and Neem Cake Top Dressing
+Apply 1 handful vermicompost + 1 tablespoon Neem Cake around each plant. This feeds the
+plant through the fruiting period and repels soil insects. Water well after applying.
+Day 55 — Fungal Disease Check
+Check for early signs of: Early Blight (brown target-board spots on lower leaves), Late Blight
+(dark water-soaked expanding patches), Powdery Mildew (white powder on leaves). If Early
+Blight or spots found: spray Baking Soda solution every 5 days. If Late Blight suspected: spray
+Bordeaux Mixture immediately and remove infected leaves. Remove and discard any heavily
+infected lower leaves.
+Day 60 — Continue Tying and Pruning
+Tie plant to stake as it grows taller. Continue removing suckers. Remove yellowed lower leaves
+to improve air circulation. Good air circulation is the best prevention against fungal diseases.
+Day 65 — Fruits Changing Colour — Reduce Watering
+
+When fruits start changing from green to yellow-orange, reduce watering slightly. This
+concentrates sugars in the fruit and improves flavour. Do not stop watering completely — just
+reduce frequency to every 3 days.
+Day 75 — Harvest First Ripe Fruits
+Harvest when fruits are fully coloured and slightly soft to touch. Twist and pull gently or use
+scissors. Do not pull roughly — damages plant. Harvest every 2 to 3 days — regular harvesting
+encourages more fruit production. Continue watering and Neem Oil spray for continued
+production.
+Day 90 — Final Harvest and Soil Preparation
+After final harvest, remove plant from pot or bed. Chop stems and leaves into small pieces and
+add to compost pile — do not throw away. Dig over the soil, add fresh compost and Neem Cake
+before next planting. Rest soil for 2 weeks before planting a new crop.
+Tomato Quick Tips
+- Always water at the base — wet leaves cause Blight and Leaf Mold.
+- Pinch off suckers regularly — more energy goes to fruits.
+- Install stakes early — do not wait until plant is tall and falling.
+- Yellow lower leaves are normal — remove them to improve air flow.
+- One neem oil spray every 10 days prevents 80 percent of pest problems.
+- Irregular watering causes Blossom End Rot — keep soil moisture consistent.
+- Grow Marigold flowers nearby — they repel Whitefly and Nematodes naturally.
+- If plant wilts suddenly and does not recover at night — Bacterial Wilt suspected. Remove
+immediately.
+- Tap flowers gently daily during flowering — helps pollination in indoor or sheltered gardens.
+- Stop nitrogen-rich feeding once fruits are forming — too much N causes leafy plant with few
+fruits.
+
+SECTION 3 — POTATO (Beginner-Friendly)
+-------------------------------------------------------------------------------------
+Crop Type: Beginner-Friendly
+Total Days to Harvest: 70 to 90 days from planting
+Season: Rabi (October to February) — needs cool weather
+Space Needed: 1 plant per 30 cm. Minimum pot depth 30 cm.
+Sunlight: Full sun — minimum 6 hours daily
+Soil: Loose, well-drained sandy loam. Mix garden soil + compost + coarse sand 2:1:1.
+Watering: Moderate — every 3 days. Consistent moisture is critical at tuber stage.
+Difficulty: Easy. Can be grown in old buckets, sacks, or grow bags.
+Complete Day-by-Day Growing Plan
+Day 1 — Prepare Seed Tubers
+Buy certified healthy seed potatoes from nursery or agri shop. Choose small egg-sized tubers or
+cut large ones into pieces with at least 2 eyes each. Dust cut surfaces with Turmeric powder to
+prevent rotting — let dry in shade for 24 hours. Do NOT use supermarket potatoes as seed —
+they are often treated to prevent sprouting.
+Day 2 — Prepare Soil
+Fill container or bed with loose soil mix: 2 parts garden soil + 1 part compost + 1 part sand. Add 2
+handfuls Neem Cake + 1 tablespoon Bone Meal per square foot. Mix well. Soil must be loose and
+crumbly — hard compact soil causes deformed small tubers. Pot depth must be minimum 30 cm
+— tubers grow downward.
+Day 3 — Planting
+Plant seed tubers 10 cm deep with eyes (sprouts) pointing upward. Space 30 cm apart in ground,
+one per large pot. Cover with soil and water lightly. Do not overwater at this stage — just keep
+soil slightly moist for sprouting.
+Day 10 — Sprouts Emerge
+Sprouts appear within 7 to 14 days. Once they appear, water regularly every 3 days. If sprouts do
+not appear by Day 14 — soil may be too warm. Wait for cooler weather or move container to
+cooler spot.
+Day 14 — First Neem Oil Spray
+Spray Neem Oil solution on all young sprouts and surrounding soil. Prevents soil insects and
+early fungal infection. Repeat every 10 days.
+Day 21 — First Earthing Up
+When plants are 15 to 20 cm tall, pile more soil or compost around the base of stems. Cover
+lower stems up to half their height. This is called earthing up or hilling. It encourages more tuber
+formation on the buried stem. Add 1 handful vermicompost while earthing up.
+Day 25 — First Jeevamrit Application
+Apply Jeevamrit (diluted 1:10) around base of each plant. 500 mL per plant. Feeds soil bacteria
+and micronutrients. Repeat every 15 days.
+Day 30 — Pest Inspection
+Check leaves for: Aphids on undersides, Colorado Beetle (orange and black striped — remove by
+hand if found), Leaf Roll (viral — remove infected plant), Late Blight (dark expanding
+water-soaked patches — most serious). Spray Neem Oil if aphids found. If Late Blight suspected
+
+— spray Bordeaux Mixture immediately.
+Day 35 — Second Earthing Up
+Earth up again — pile more soil around stems. By now stem base should be well covered. This
+prevents tubers growing near surface from turning green — green potatoes are toxic. Add Neem
+Cake around plants while earthing up.
+Day 40 — Flowering Stage
+Potato plants produce white or purple flowers. Flowering means tubers are forming underground.
+Do NOT disturb soil now. Maintain consistent watering every 3 days. Apply Banana Peel liquid
+(soaked peels water) as Potassium boost for tuber development. Spray Panchagavya at 3
+percent to boost tuber bulking.
+Day 45 — Blight Prevention Spray
+Even without symptoms — spray Baking Soda solution or dilute Turmeric water on all leaves.
+Late Blight can destroy the entire crop in 7 days if not caught early. During cold rainy weather —
+spray Bordeaux Mixture every 7 days as prevention.
+Day 55 — Reduce Watering
+As plants start to look slightly yellow and tired — reduce watering to every 5 days. This is normal
+— the plant is putting energy into tuber maturation not leaf growth.
+Day 65 — Test Harvest
+Dig carefully at the base of one plant with fingers to check tuber size. If tubers are small — wait 2
+more weeks. Skin should feel set and firm — not come off with light rubbing.
+Day 70 — Haulm Killing — Stop Tops
+Cut or break off all above-ground stems 10 days before final harvest. This tells the plant to stop
+growing and harden the tuber skin for storage. Do not water after haulm killing.
+Day 80 — Harvest
+Dig tubers carefully with a hand fork or garden spade. Lift from the side — do not stab through
+tubers. Cure harvested tubers in a dark cool well-ventilated place for 7 to 10 days before eating.
+Curing toughens the skin and improves storage life. Store in cool dark place — never in sunlight
+(turns green and becomes toxic).
+Day 90 — Soil Recovery
+Add 2 handfuls compost and 1 handful Neem Cake to the bed. Do NOT grow potato or tomato in
+same bed for next 2 seasons — disease prevention.
+Potato Quick Tips
+- Loose soil is everything — compacted soil means small deformed tubers.
+- Earth up twice — more buried stem means more tubers.
+- Never let tubers turn green in sunlight — green potato is toxic.
+- Consistent moisture at tuber stage prevents hollow heart and cracking.
+- Cure harvested potatoes for 7 days — skin becomes tough and storage life triples.
+- Use certified seed potatoes — supermarket potatoes are treated and may not sprout.
+- Late Blight is the biggest threat — act at first dark wet leaf lesion, do not wait.
+- Cool weather below 20 degrees C at night is essential for good tuber formation.
+- Do not plant potato where tomato or chilli grew last season — shared diseases.
+
+SECTION 4 — CHILLI (Beginner-Friendly)
+-------------------------------------------------------------------------------------
+Crop Type: Beginner-Friendly — very suitable for pots
+Total Days to Harvest: 90 to 120 days from transplanting
+Season: Year-round in most of India. Best sowing: January-February or June-July
+Space Needed: 1 plant per 12-inch pot. Space 45 cm apart in ground.
+Sunlight: Full sun — minimum 6 to 8 hours daily. More sun means more chillies.
+Soil: Well-drained loamy soil pH 6.0 to 7.0. Mix garden soil + compost + sand 2:1:1.
+Watering: Moderate — every 2 to 3 days. Avoid waterlogging — causes root rot.
+Difficulty: Very Easy. One of the best crops for beginners.
+Complete Day-by-Day Growing Plan
+Day 1 — Seed Preparation
+Soak chilli seeds in water for 8 hours before sowing — improves germination speed. Use seeds
+from a good organic variety: Jwala, Byadgi, or local variety. Avoid hybrid F1 seeds as their
+offspring do not breed true.
+Day 2 — Sow Seeds in Nursery
+Fill small cups or seedling tray with fine compost or coco peat. Sow 2 to 3 seeds per cup, 0.5 cm
+deep. Water gently. Cover tray with plastic wrap or newspaper to retain moisture and warmth.
+Keep in warm place. Seeds germinate in 7 to 12 days. Remove cover once sprouts appear.
+Day 10 — Seedling Care
+Thin to 1 seedling per cup by snipping weaker seedlings at soil level. Water every 2 days. Place
+in full sun once seedlings have 2 true leaves. Do not overwater — tiny seedlings rot quickly in
+waterlogged soil.
+Day 20 — Prepare Main Planting Pot or Bed
+Mix soil: 2 parts garden soil + 1 part compost + 1 part sand. Add 2 handfuls Neem Cake + 1
+tablespoon Bone Meal per pot. Fill pot with drainage layer of small stones at bottom, then soil
+mix.
+Day 25 — Transplanting
+Transplant seedlings when they are 10 to 12 cm tall with 5 to 6 leaves. Water seedlings 1 hour
+before transplanting — reduces transplant shock. Dig hole, add 1 handful vermicompost, place
+seedling at same depth as in nursery cup. Firm soil gently. Water immediately. Provide afternoon
+shade for 2 to 3 days.
+Day 30 — First Neem Oil Spray
+Preventive neem oil spray on all leaves including undersides. Chilli is very prone to Whitefly —
+the main carrier of Leaf Curl Virus. Install yellow sticky trap near plant to catch and monitor
+Whitefly. Repeat Neem Oil spray every 10 days.
+Day 35 — First Jeevamrit Application
+Apply Jeevamrit (1:10 dilution) as soil drench. 500 mL per plant. Also apply Seaweed Extract
+foliar spray (2 mL per litre) to boost early growth. Repeat both every 15 days.
+Day 40 — Pinching Growing Tip
+When plant has 8 to 10 leaves, pinch off the very tip of the main stem. This causes the plant to
+branch out and produce many more fruiting branches. More branches means more chillies. This
+is the most important step for high yield.
+
+Day 45 — Second Compost Application
+Apply 1 handful vermicompost + 1 tablespoon Neem Cake around plant base. Water after
+applying. Plant is entering rapid growth phase — needs nutrients.
+Day 50 — Flowering Begins
+Small white flowers appear. Now switch fertilizer focus to Potassium. Apply Banana Peel liquid or
+Wood Ash around base every 10 days. Spray Panchagavya at 3 percent on flowers and leaves.
+Potassium improves flower retention and fruit set.
+Day 55 — Pest Check — Most Critical Stage
+Inspect every day for Whitefly on leaf undersides. If even a few Whitefly seen — spray Neem Oil
++ Garlic-Chilli Spray together. Whitefly carries Leaf Curl Virus — once a plant is infected there is
+no cure. Remove and discard any plant showing severe leaf curl immediately — prevents spread
+to healthy plants.
+Day 60 — Fruit Set
+Small green chillies visible. Continue consistent watering every 2 days. Spray Calcium solution
+(Dissolve 1 teaspoon Epsom Salt in 1 litre water + 1 teaspoon agricultural lime water) on young
+developing fruits. Calcium prevents tip burn and fruit cracking.
+Day 70 — Anthracnose Prevention
+As fruits develop, watch for sunken dark spots on fruit surface — this is Anthracnose. Spray
+Bordeaux Mixture every 15 days preventively during fruiting stage. Remove any infected fruits
+immediately and do not compost them.
+Day 80 — First Harvest of Green Chillies
+Harvest green chillies when they reach full size. Cut with scissors — do not pull as it breaks
+branches. Regular harvesting promotes more flower and fruit production. Continue Neem Oil
+spray every 10 days.
+Day 100 — Red Chilli Harvest
+Allow some fruits to fully ripen to red for dried chilli and seed saving. Red chillies have higher
+Vitamin C and flavour. Dry harvested red chillies in strong sun for 3 to 5 days before storing.
+Day 120 — End of Season
+After main harvest, prune plant to 30 cm stumps. Apply fresh compost and water well. Chilli is a
+perennial — with this treatment it regrows and produces a second season. Many home gardeners
+keep chilli plants for 2 to 3 years.
+Chilli Quick Tips
+- Pinch the growing tip at 8 to 10 leaves — this single step doubles your yield.
+- More sunlight = more and hotter chillies. Find the sunniest spot.
+- Whitefly is the biggest enemy — check leaf undersides daily.
+- Never allow waterlogging — chilli roots rot very quickly in wet soil.
+- Prune plant after first harvest — it regrows and produces for 2 to 3 more seasons.
+- Avoid nitrogen-heavy feeding after flowering starts — causes leaf growth not chillies.
+- Plant marigold nearby — repels Whitefly naturally.
+- If leaves curl upward and become small and leathery — Leaf Curl Virus. Remove plant
+immediately.
+- Red chillies are just fully ripe green chillies — leave them on plant to turn red.
+- Save seeds from best fruits of organic plants for next season — free seeds every year.
+
+SECTION 5 — WHEAT (Moderate — Needs Space)
+-------------------------------------------------------------------------------------
+Crop Type: Moderate — best in ground or large raised bed. Can do in large containers.
+Total Days to Harvest: 110 to 130 days from sowing
+Season: Rabi — sow November to December. Harvest March to April.
+Space Needed: Sow densely — 5 cm between seeds in rows 20 cm apart.
+Sunlight: Full sun — minimum 6 hours daily. Cool weather during growth.
+Soil: Loamy well-drained soil pH 6.0 to 7.5. Mix garden soil + compost 3:1.
+Watering: Medium — 5 to 6 waterings at critical stages. Not too much.
+Difficulty: Moderate. Rewarding for home garden — you can make your own flour.
+Complete Day-by-Day Growing Plan
+Day 1 — Seed Selection and Soil Preparation
+Buy organic wheat seed from local agri shop or use good quality whole grain wheat. Prepare
+raised bed or ground plot: dig 20 cm deep, add 2 kg compost per square metre, 2 handfuls Neem
+Cake, and 1 handful Bone Meal. Mix well into soil. Rake surface smooth and level.
+Day 3 — Seed Treatment
+Dissolve 5 grams Trichoderma powder in 100 mL water. Mix 500 grams wheat seeds with this
+solution and let dry in shade for 1 hour. This coating protects seeds from soil-borne fungal
+diseases including Loose Smut. Alternatively, mix seeds with 2 grams of Turmeric powder before
+sowing.
+Day 4 — Sowing
+Sow seeds by hand — scatter or place in furrows 5 cm apart, 3 to 4 cm deep. Make rows 20 cm
+apart. Cover with soil and water gently. Keep soil moist for germination — water every day for first
+7 days if no rain. Seeds germinate in 4 to 7 days.
+Day 10 — Germination and First Water
+Seedlings emerge as small green spikes. Water every 3 days now. This first irrigation at 10 days
+is called Crown Root Initiation — very important. Missing this irrigation reduces yield significantly.
+Day 15 — Weed Removal
+Hand pull any weeds appearing between wheat rows. Weeds compete with wheat especially at
+early stage. Do not use herbicides — hand weeding is the organic method. Mulch between rows
+with dry leaves to suppress future weed growth.
+Day 21 — First Jeevamrit Application
+Apply Jeevamrit around base of wheat rows as soil drench. This feeds beneficial bacteria that
+help wheat roots absorb nutrients. Also apply dilute Seaweed Extract (2 mL per litre) as foliar
+spray. Repeat both every 15 days.
+Day 25 — Tillering Stage — Second Irrigation
+At tillering, wheat plants produce multiple side shoots. This is the second most critical irrigation
+point. Water thoroughly. Apply 1 handful vermicompost as top dressing around wheat rows.
+Water after applying compost.
+Day 30 — Rust Prevention Spray
+Spray dilute Bordeaux Mixture on all wheat leaves. Wheat Rust is the most common and
+damaging disease. Prevention is much better than treatment. Repeat every 15 days.
+Day 40 — Jointing Stage
+
+Stems start elongating and joints become visible. Water thoroughly — third critical irrigation.
+Apply Banana Peel liquid or Wood Ash for Potassium — strengthens stems against lodging.
+Check for yellow or orange powder on leaves — if seen, that is Rust. Apply Bordeaux
+immediately.
+Day 50 — Neem Oil Spray for Aphids
+Wheat Aphids commonly attack at this stage — tiny green insects on leaves. Preventive Neem
+Oil spray even if no aphids visible. Aphids spread viruses and reduce grain quality. Spray every
+10 days.
+Day 60 — Heading Stage — Fourth Irrigation
+Wheat heads (ears) begin to emerge. This is the flowering stage. Water thoroughly — fourth
+critical irrigation. Apply Panchagavya spray at 3 percent on heads and leaves. Panchagavya
+improves grain filling and protein content.
+Day 70 — Grain Filling
+Grains visible and filling inside the head. Fifth critical irrigation — water once more. After this do
+not add any fertilizer — it is too late for the grain to benefit. Continue Bordeaux spray
+preventively.
+Day 90 — Grains in Dough Stage
+Press a grain between fingernails — it should feel like dough not liquid. Stop all irrigation now.
+Allow crop to dry naturally in field.
+Day 110 — Harvest
+When all leaves turn golden yellow and grains are hard and dry — harvest time. Cut wheat
+bundles with sickle or scissors near base. Tie in small bundles and hang upside down in dry airy
+shade for 7 days to finish drying. Thresh by beating bundles on a hard surface or tarpaulin to
+release grain. Winnow in light breeze to separate grain from chaff. Store grain in dry airtight
+containers.
+Day 120 — Soil Recovery After Wheat
+Chop wheat straw and mix into soil as green manure. Add fresh compost. Water well. Excellent to
+plant legumes (Green Gram, Beans) after wheat — they fix nitrogen back into soil.
+Wheat Quick Tips
+- Cool weather is essential — wheat grown in heat produces poor quality grain.
+- Never miss the Crown Root Initiation irrigation at Day 10 — it sets the crop foundation.
+- Rust (orange powder on leaves) spreads fast — spray Bordeaux at first sign.
+- Treat seeds with Trichoderma before sowing — prevents Loose Smut completely.
+- Do not apply nitrogen fertilizer after heading — grain quality reduces.
+- Harvest when golden — do not wait too long or grain shatters and falls.
+- Wheat after Groundnut in rotation gives better yield — residual nitrogen from groundnut.
+- Hand weed at least twice — weeds at early stage reduce wheat yield by 30 to 40 percent.
+
+SECTION 6 — GROUNDNUT (Beginner-Friendly)
+-------------------------------------------------------------------------------------
+Crop Type: Beginner-Friendly — grows underground, very satisfying to harvest
+Total Days to Harvest: 100 to 115 days from sowing
+Season: Kharif — sow June to July. Also February to March in some regions.
+Space Needed: 1 plant per 30 cm. Rows 30 cm apart.
+Sunlight: Full sun — minimum 6 hours. Warm weather crop.
+Soil: Light sandy loam pH 6.0 to 6.5. Must be loose — hard soil blocks pod development.
+Watering: Moderate to low — 3 to 5 waterings at critical stages. Avoid waterlogging.
+Difficulty: Easy. Children love growing groundnuts — very engaging crop.
+Complete Day-by-Day Growing Plan
+Day 1 — Seed Preparation — Shelling and Treatment
+Shell groundnut pods just before sowing — do not shell days in advance as seeds dry out. Select
+plump healthy seeds — reject shrivelled or discoloured ones. Treat seeds with Rhizobium
+inoculant: mix Rhizobium powder with 10 mL sugar water to make a paste, coat seeds evenly
+and dry in shade for 30 minutes before sowing. Rhizobium bacteria fix atmospheric Nitrogen into
+soil — this is the key to organic groundnut. Also dust with Trichoderma powder — prevents seed
+rot.
+Day 2 — Soil Preparation
+Groundnut needs very loose soil. Dig deep — 30 cm minimum. Add 1 kg compost per square
+metre and 2 handfuls Neem Cake. Do NOT add heavy Nitrogen compost — groundnut makes its
+own nitrogen. Add Bone Meal (1 tablespoon per square foot) — Phosphorus for root and pod
+development. Rake very fine and loose — no clumps or hard lumps.
+Day 3 — Sowing
+Sow seeds 4 to 5 cm deep, 30 cm apart in rows 30 cm apart. Place seed with the pointed end
+downward. Cover lightly with loose soil. Water gently — do not compact soil over seeds. Seeds
+germinate in 7 to 10 days.
+Day 10 — Germination
+Seedlings emerge with two large seed leaves. Water every 4 days. Check for damping off — if
+seedlings collapse at soil level, apply Trichoderma drench immediately.
+Day 14 — First Neem Oil Spray
+Preventive Neem Oil spray on all young plants. Aphids commonly attack groundnut early. Repeat
+every 10 days.
+Day 21 — Thinning and Weed Removal
+Remove weaker seedlings if 2 sprouted in same hole — keep strongest one. Hand weed
+thoroughly — groundnut plants are low-growing and weeds shade them easily. Weed again at 45
+days. After that groundnut canopy covers soil and suppresses weeds itself.
+Day 25 — First Jeevamrit Application
+Apply Jeevamrit (1:10) as soil drench. 500 mL per plant. Repeat every 15 days. This feeds the
+Rhizobium bacteria in root nodules. Apply Seaweed Extract foliar spray at 2 mL per litre.
+Day 35 — Flowering Stage
+Small yellow flowers appear. This is a beautiful stage. At this point apply Gypsum (Calcium
+Sulphate) — this is the most important input for groundnut. Broadcast 100 grams Gypsum per
+
+square metre over the soil surface. Gypsum provides Calcium directly to developing pods through
+the soil. Sprinkle Boron (1 gram Borax per litre foliar spray) — prevents empty pods.
+Day 40 — Pegging Stage — Most Critical
+After flowering, the flower stalk bends downward and buries itself into soil — this is called a peg.
+The peg enters soil and forms the groundnut pod underground. Keep soil around plants moist
+and very loose — pegs cannot enter hard dry soil. Do NOT disturb soil around plants. Water
+gently every 3 days. This is the most critical stage of groundnut growing.
+Day 45 — Second Gypsum Application
+Apply another round of Gypsum powder over soil. This second application reaches the pods that
+formed later. Calcium inside the pod prevents empty shells — the main problem with homegrown
+groundnut.
+Day 50 — Leaf Spot Prevention
+Check leaves for circular brown spots with yellow halo — this is Tikka Leaf Spot. Spray Bordeaux
+Mixture every 15 days as prevention from this stage. Serious leaf spot causes premature leaf
+drop which reduces pod filling. Remove and discard (do not compost) heavily spotted leaves.
+Day 60 — Pod Development
+Pods are filling underground. Maintain consistent moisture — not too wet, not too dry. Drought at
+this stage causes the pods to fill with shrivelled small seeds. Apply Seaweed Extract and
+Panchagavya as foliar spray — improves seed quality.
+Day 75 — Reducing Water
+Reduce watering to every 5 to 6 days. Plants look slightly yellowish — this is normal as energy
+moves to pods. Do not feed more fertilizer — too late to benefit.
+Day 90 — Maturity Test
+Pull one plant carefully and check pods. Inner pod wall should show dark veins — this is the
+maturity sign. Seeds should be plump and fill the shell completely. If seeds are still small — wait 2
+more weeks.
+Day 100 — Harvest
+Pull entire plants out of ground by hand or with a fork. Shake soil off roots. Lay plants upside
+down in sun for 3 to 5 days to dry. Shells should feel dry and papery when ready. Shell pods and
+dry kernels further in shade for 1 week before storing. Store in cool dry place in mesh bags or
+open containers — not airtight as they need to breathe.
+Day 110 — Soil After Groundnut
+Groundnut leaves Nitrogen-rich nodules in soil from Rhizobium activity. Chop and incorporate
+plant stems into soil. This soil is excellent for growing Wheat, Maize, or any cereal next season —
+reduced Nitrogen fertilizer needed.
+Groundnut Quick Tips
+- Rhizobium seed treatment is the single most important step — do not skip it.
+- Loose soil is everything — hard soil means pegs cannot enter and pods do not form.
+- Gypsum application at flowering is essential — provides Calcium for pod filling.
+- Do not disturb soil from flowering to harvest — you will break the underground pegs.
+- Drought at pegging and pod filling causes empty shells — water consistently at this stage.
+- Dry harvested pods thoroughly before storage — wet groundnuts develop Aflatoxin mold which
+is toxic.
+
+- After groundnut, soil is enriched with Nitrogen — grow wheat or maize next for best benefit.
+- Boron spray at flowering prevents empty pods — very common deficiency in home gardens.
+- Do not over-irrigate — groundnut roots rot quickly in waterlogged soil.
+
+SECTION 7 — COMMON PROBLEMS AND ORGANIC SOLUTIONS
+-------------------------------------------------------------------------------------
+This section helps the AI planner give correct advice when the farmer reports a problem. Each
+problem has a clear description, which crop it affects, and the organic solution.
+Yellow leaves on lower part of plant
+Affects: All crops
+Cause: Nitrogen deficiency OR natural aging of lower leaves. Solution: Apply Jeevamrit soil
+drench immediately. Spray dilute Seaweed Extract (2 mL per litre) on leaves for quick response.
+If only bottom 2 to 3 leaves are yellow — normal aging, remove and discard. If yellowing spreads
+upward fast — Nitrogen deficiency, apply compost top dressing.
+White powder on leaves
+Affects: Tomato, Chilli, Wheat
+Cause: Powdery Mildew fungal disease. Favoured by dry weather and warm days. Solution:
+Spray Baking Soda solution (1 teaspoon in 1 litre water) every 5 days. Or spray dilute Buttermilk
+(1 part buttermilk in 9 parts water). Remove heavily infected leaves. Improve air circulation
+around plants.
+Dark brown spots with rings on leaves (target board pattern)
+Affects: Tomato, Potato
+Cause: Early Blight fungal disease (Alternaria). Very common in home gardens. Solution: Spray
+Bordeaux Mixture every 7 days. Remove infected leaves immediately. Avoid wetting leaves when
+watering. Apply Neem Oil spray preventively.
+Water-soaked expanding dark patches on leaves spreading fast
+Affects: Tomato, Potato
+Cause: Late Blight — most serious fungal disease. Can destroy crop in 7 days. Solution:
+URGENT — spray Bordeaux Mixture immediately. Remove all infected plant parts. Switch to drip
+or base watering only. Spray every 5 days. If more than half the plant is infected and weather is
+humid — harvest what you can and remove plant.
+Tiny green or black clusters on leaves and stems
+Affects: All crops
+Cause: Aphids — sucking insects. Solution: Spray Garlic-Chilli Spray immediately. Follow with
+Neem Oil spray next day. Wash aphid clusters off with strong water jet first, then spray. Spray
+every 5 days until gone. Introduce Ladybird beetles if possible — they eat aphids.
+Small white flies flutter when plant is disturbed
+Affects: Tomato, Chilli
+Cause: Whitefly — carries Leaf Curl Virus to Tomato and Chilli. Solution: Install yellow sticky
+traps immediately. Spray Neem Oil + Garlic spray together. Remove badly infested leaves. Spray
+every 5 days. This is URGENT for chilli — whitefly causes Leaf Curl Virus which has no cure.
+Leaves curl upward, become small, leathery, yellow
+Affects: Tomato, Chilli
+Cause: Leaf Curl Virus — spread by Whitefly. NO CURE once infected. Solution: Remove and
+destroy infected plant immediately. Do not compost. Control Whitefly on remaining healthy plants
+aggressively with Neem Oil. Prevent by controlling Whitefly from Day 1.
+
+Plant wilts suddenly and does not recover even at night
+Affects: Tomato, Chilli, Potato
+Cause: Bacterial Wilt or Fusarium Wilt — soil-borne disease. Test: cut stem near base and dip in
+glass of water — if white milky strands ooze out, it is Bacterial Wilt. Solution: Remove entire plant
+with surrounding soil — do not compost. Apply Trichoderma drench around remaining plants. Do
+not plant same crop or family in that spot for 2 seasons.
+Orange or yellow powdery dust on wheat leaves
+Affects: Wheat
+Cause: Rust disease — most damaging wheat disease. Spreads very fast. Solution: Spray
+Bordeaux Mixture immediately. Remove and burn infected leaves. Repeat spray every 7 days.
+Do not add nitrogen fertilizer — worsens rust. If more than 30 percent leaves infected — harvest
+early and save what you can.
+Dark sunken lesion at bottom of tomato fruit
+Affects: Tomato
+Cause: Blossom End Rot — Calcium deficiency caused by irregular watering. NOT a disease.
+Solution: Spray Calcium Nitrate (1 teaspoon in 1 litre water) on developing fruits. Maintain
+consistent soil moisture — the root cause is irregular watering. Affected fruits cannot be
+recovered — prevent future fruits with consistent watering.
+Fruits have sunken dark spots
+Affects: Chilli, Tomato, Mango
+Cause: Anthracnose fungal disease on fruit. Solution: Remove and discard infected fruits. Spray
+Bordeaux Mixture every 10 days. Harvest ripe fruits immediately — do not leave on plant.
+Reduce overhead watering.
+Soil stays wet, plant looks droopy but soil is moist
+Affects: All crops
+Cause: Root Rot from overwatering or poor drainage. Roots cannot breathe in waterlogged soil.
+Solution: Stop watering immediately. Improve drainage by adding coarse sand or making
+drainage holes. Apply Trichoderma soil drench to suppress root rot fungi. Allow soil to dry out
+before next watering.
+
+SECTION 8 — AI PLANNER TIPS AND ACTIVITY RULES
+-------------------------------------------------------------------------------------
+This section contains structured rules for the AI to generate daily planner suggestions matching the
+UI shown. Each rule maps a crop stage to a specific activity with timing.
+General Planner Rules for All Crops
+- Day 1 action is always: Prepare soil — mix compost, Neem Cake, and Bone Meal.
+- Day 2 or 3 action is always: Sow seeds or buy seedlings for transplanting.
+- Day 7 to 10 action: First watering — establish consistent watering routine.
+- Day 14 action: First preventive Neem Oil spray — apply before pests appear.
+- Day 15 action: First Jeevamrit application — soil drench.
+- Day 21 to 25 action: Check germination, thin seedlings, first weed removal.
+- Day 25 to 30 action: First compost top dressing.
+- Day 30 action: Pest inspection — report any findings.
+- Every 10 days: Neem Oil spray reminder.
+- Every 15 days: Jeevamrit or Seaweed Extract application reminder.
+- At flowering stage: Apply Panchagavya spray and Banana Peel Potassium boost.
+- At fruiting stage: Increase watering frequency. Apply Calcium spray.
+- Pre-harvest: Reduce watering. Stop fertilizer application.
+- Post-harvest: Soil recovery — add compost, plan rotation.
+- Weather rule: High humidity forecast — schedule Bordeaux Mixture spray.
+- Weather rule: Rain expected — skip spray scheduled for that day, reschedule +1 day.
+- Weather rule: Temperature above 35 degrees — increase watering frequency.
+- Problem reported: Yellow leaves — suggest Jeevamrit and Seaweed foliar spray.
+- Problem reported: White powder on leaves — suggest Baking Soda spray every 5 days.
+- Problem reported: Aphids — suggest Garlic-Chilli spray followed by Neem Oil.
+- Problem reported: Plant wilting suddenly — suspect wilt disease, suggest removal.
+- Crop stage: before sowing — suggest soil preparation, seed treatment activities.
+- Crop stage: growing — suggest foliar sprays, top dressing, pest monitoring.
+- Crop stage: flowering — suggest Panchagavya spray, Potassium feeding, pollination check.
+- Crop stage: fruiting — suggest Calcium spray, consistent watering, harvest preparation.
+- Crop stage: harvest ready — suggest harvest timing, storage preparation.
+Tip Categories for the Planner UI
+Use compost: Apply 1 to 2 handfuls of vermicompost or FYM around plant base every 30 days.
+Avoid overwatering: Check soil with finger before watering — water only when top 2 cm is dry.
+Spray Neem Oil: Mix 5 mL Neem Oil + 1 mL soap in 1 litre warm water. Spray every 10 days in
+evening.
+Check leaves daily: Inspect both sides of leaves every morning. Early detection saves the crop.
+Add Jeevamrit: Apply fermented Jeevamrit around plant base every 15 days for healthy soil
+bacteria.
+
+Earth up potato: Pile more soil around potato stems when 15 cm tall. Repeat at 35 days.
+Install sticky trap: Hang yellow sticky trap near plants. Catches Whitefly before they multiply.
+Pinch chilli tip: Pinch main stem tip when plant has 8 to 10 leaves — doubles branching and yield.
+Treat wheat seeds: Coat seeds with Trichoderma paste before sowing — prevents Loose Smut
+completely.
+Rhizobium for groundnut: Mix Rhizobium inoculant with seeds before planting — crop makes its
+own Nitrogen.
+Add Gypsum: Broadcast Gypsum at groundnut flowering — provides Calcium for pod filling.
+Harvest regularly: Pick ripe tomatoes and chillies every 2 to 3 days — promotes more flowering.
+Rotate crops: Never plant same crop or same family in same spot two seasons in a row.
+Cure potatoes: After harvest, keep potatoes in dark airy place for 7 days before eating.
+Dry groundnuts: Dry harvested groundnuts in sun for 3 to 5 days — prevents Aflatoxin mold.
+-------------------------------------------------------------------------------------
+Organic Home Garden Guide — AI Planner Knowledge Base | CropAI 2026
